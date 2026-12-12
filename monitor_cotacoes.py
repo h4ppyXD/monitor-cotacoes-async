@@ -1,3 +1,12 @@
+
+#   Author  :   h4ppyXD
+#   Github  :   https://github.com/h4ppyXD
+#   Data    :   11/12/2026
+
+
+
+
+
 import asyncio
 import json
 import time
